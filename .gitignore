@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Java compiled files
+*.class
+
+# C/C++ compiled programs
+*.o
+Programs/C/main
+Programs/Cpp/main
+
+# Temporary files
+*.tmp
