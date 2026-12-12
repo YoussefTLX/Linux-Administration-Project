@@ -1,0 +1,6 @@
+INFO: Application started
+ERROR: Database connection failed
+INFO: New session created
+WARNING: Slow response detected
+ERROR: Invalid user input
+INFO: Application closed

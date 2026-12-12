@@ -1,0 +1,54 @@
+================================
+ TEXT PROCESSING REPORT - LA-02
+================================
+
+Log files:
+TextProcessing_Workspace/Logs/system.log
+TextProcessing_Workspace/Logs/application.log
+
+ERROR messages:
+TextProcessing_Workspace/Logs/application.log:2:ERROR: Database connection failed
+TextProcessing_Workspace/Logs/application.log:5:ERROR: Invalid user input
+TextProcessing_Workspace/Logs/system.log:2:ERROR: Disk space is low
+TextProcessing_Workspace/Logs/system.log:5:ERROR: Backup failed
+
+First 3 lines of system.log:
+INFO: System started
+ERROR: Disk space is low
+INFO: User logged in
+
+Last 3 lines of system.log:
+WARNING: Memory usage is high
+ERROR: Backup failed
+INFO: System check completed
+
+Sorted users:
+Ahmed
+Ahmed
+Ali
+Mohamed
+Mohamed
+Omar
+Sara
+
+Unique users:
+Ahmed
+Ali
+Mohamed
+Omar
+Sara
+
+Event frequency:
+      1 Download
+      3 Login
+      2 Logout
+      1 Upload
+
+File statistics:
+ 7  7 42 TextProcessing_Workspace/Data/users.txt
+
+Files containing ERROR:
+2
+
+Lines containing ERROR:
+4
